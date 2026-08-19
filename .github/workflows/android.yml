@@ -28,3 +28,8 @@ jobs:
       - name: Build APK
         run: gradle assembleDebug
         working-directory: GPCAdmin
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: GPCAdmin-APK
+          path: GPCAdmin/app/build/outputs/apk/debug/app-debug.apk
